@@ -2,6 +2,10 @@
 
 A standalone 3D Solar System exploration adventure for **macOS** and **offline standalone HTML**.
 
+### Direct Downloads (v1.0.0 — 100% Offline)
+- **macOS Desktop App (Apple Silicon `.dmg`)**: [Download SOLARIS v1.0.0 for macOS](https://github.com/avdezign/solaris-the-last-expedition/releases/download/v1.0.0/SOLARIS.-.The.Last.Expedition-1.0.0-arm64.dmg)
+- **Standalone Offline HTML**: [Download SOLARIS v1.0.0 Offline HTML](https://github.com/avdezign/solaris-the-last-expedition/releases/download/v1.0.0/index.html)
+
 Set in the year **2347**, humanity's colonies across the Solar System have fallen silent after Earth's communications abruptly vanish—and an ancient, non-human signal begins pulsing from beyond Neptune. Pilot your experimental exploration vessel, fly across the Solar System, land on 14 distinct procedural worlds, mine resources, craft survival tech, build planetary bases, commission 7 spacecraft classes, and uncover what happened to humanity.
 
 ---
@@ -25,7 +29,7 @@ Set in the year **2347**, humanity's colonies across the Solar System have falle
 Double-click `BUILDS/HTML/index.html` in Safari, Chrome, Firefox, or Edge.
 
 ### Play on macOS
-Download `SOLARIS - The Last Expedition-1.0.0-arm64.dmg` from the [Releases](../../releases) page, or build locally from source:
+[Direct Download: SOLARIS - The Last Expedition v1.0.0 (.dmg)](https://github.com/avdezign/solaris-the-last-expedition/releases/download/v1.0.0/SOLARIS.-.The.Last.Expedition-1.0.0-arm64.dmg) (or view all [Releases](https://github.com/avdezign/solaris-the-last-expedition/releases)), or build locally from source:
 
 ```bash
 npm install
