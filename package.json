@@ -1,0 +1,45 @@
+{
+  "name": "solaris-the-last-expedition",
+  "version": "1.0.0",
+  "description": "SOLARIS: THE LAST EXPEDITION — Standalone 3D Solar System Exploration Adventure for macOS and HTML",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build:html": "vite build --mode singlefile",
+    "typecheck": "tsc --noEmit",
+    "start:mac": "npm run build:html && electron .",
+    "build:mac": "npm run build:html && electron-builder --mac"
+  },
+  "build": {
+    "appId": "com.solaris.thelastexpedition",
+    "productName": "SOLARIS - The Last Expedition",
+    "directories": {
+      "output": "BUILDS/MAC"
+    },
+    "files": [
+      "electron/**/*",
+      "BUILDS/HTML/index.html",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.games",
+      "icon": "ASSETS/icon.png",
+      "target": [
+        "dir",
+        "dmg"
+      ]
+    }
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.169.0",
+    "electron": "^31.7.6",
+    "electron-builder": "^24.13.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}

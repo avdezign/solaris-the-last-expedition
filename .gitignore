@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Build outputs (keep BUILDS/HTML/index.html in repo; large macOS binaries go in GitHub Releases)
+dist/
+BUILDS/MAC/
+
+# OS & Editor files
+.DS_Store
+**/.DS_Store
+*.log
